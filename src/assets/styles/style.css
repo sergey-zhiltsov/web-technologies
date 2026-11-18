@@ -9,3 +9,107 @@
 .test {
     color: red !important;
 }
+
+
+
+/* Оформление всех абзацев */
+.text {
+    font-size: 16px;
+    line-height: 26px;
+    color: #1F3F68;
+}
+
+/* Главный заголовок h1 */
+.main-title {
+    font-size: 64px;
+    color: #1F3F68;
+}
+
+/* Заголовок h2 на странице контактов */
+.contacts-title {
+    font-weight: 500;
+    font-size: 44px;
+    text-align: center;
+}
+
+/* Заголовки h3 */
+.section-title {
+    font-size: 36px;
+    text-align: center;
+}
+
+/* Заголовки h4 */
+.small-title {
+    font-size: 20px;
+    line-height: 30px;
+    color: #1F3F68;
+}
+
+
+/* Оформление полей ввода на странице контактов */
+.form-field {
+    border: 1px solid #356EAD;
+    box-sizing: border-box;
+    border-radius: 10px;
+    opacity: 0.4;
+}
+
+
+/* Кнопка отправки формы */
+.submit-button {
+    background: #5A98D0;
+    box-shadow: 5px 20px 50px rgba(16, 112, 177, 0.2);
+    border-radius: 10px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 26px;
+    text-align: center;
+    color: #FFFFFF;
+    text-transform: uppercase;
+
+    /* Дополнительные свойства для удобства */
+    border: none;
+    padding: 15px 40px;
+    cursor: pointer;
+}
+
+
+/* Фоновое изображение формы контактов */
+.contact-form {
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, 0.8),
+            rgba(255, 255, 255, 0.8)
+        ),
+        url("../../logo.avif");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 500px;
+}
+
+
+/* Хлебные крошки */
+.breadcrumbs {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 16px;
+    line-height: 26px;
+    color: #1F3F68;
+}
+
+.breadcrumbs a {
+    color: #356EAD;
+    text-decoration: none;
+}
+
+.breadcrumbs a:hover {
+    text-decoration: underline;
+}
