@@ -1,0 +1,12 @@
+@use "variables" as *;
+
+html {
+    font-family: $font-main;
+    font-weight: 400;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
