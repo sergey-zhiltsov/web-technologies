@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+    background: #2e353d;
+}
+.menuButton{
+    width: 150px;
+    padding: 15px;
+    margin: 10px;
+    color: white;
+    background: #007b32;
+    text-align: center;
+    cursor: pointer;
+}
+.menuButton:hover{
+    background: #009641;
+}
+.schetvalue {
+    text-align: center;
+    color: white;
+    margin-top:10px;
+}
+#game{
+    border-collapse: collapse;
+    margin: 2% auto 0;
+}
+#menu{
+    display: flex;
+    justify-content: center;
+}
+td.cell{
+    width: 20px;
+    height: 20px;
+    border: 1px dotted #eee;
+    border-collapse: collapse;
+}
+.food{
+    background: #00d021;
+}
+.snakeBody{
+    background: #e5e5e5;
+}
+.snakeHead{
+    background: #9b0013;
+}
+.disabled {
+    background: #7c7c7c;
+}
+.disabled:hover{
+    background: #7c7c7c;
+}
+body { font-family: Arial, sans-serif; color: white; }
+main { margin: 3vh auto; text-align: center; max-width: 520px; padding: 0 12px; }
+h1 { font-size: 32px; }
+.schetvalue { font-size: 19px; margin-bottom: 16px; }
+#game { background: #17232d; }
+td.cell {
+    width: min(4.3vw, 2.7vh, 22px);
+    height: min(4.3vw, 2.7vh, 22px);
+    border: 1px solid #354450;
+    background: transparent;
+}
+td.food { background: #6bea80; border-radius: 50%; }
+td.snakeBody { background: #f1f5fb; }
+td.snakeHead { background: #ff6268; }
+#menu { margin: 14px auto; gap: 12px; }
+.menuButton { border: 0; border-radius: 9px; font-size: 16px; margin: 0; padding: 13px 6px; }
+.help { font-size: 14px; color: #d4dfe8; line-height: 1.6; }
