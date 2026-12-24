@@ -220,7 +220,7 @@ hr {
 .footer {
     width: calc(100% - 40px);
     max-width: 1200px;
-    margin: 60px auto 24px;
+    margin: auto auto 24px;
     padding: 24px 32px;
     background-color: #101828;
     border-radius: 12px;
