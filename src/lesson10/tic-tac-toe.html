@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Крестики-нолики</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+<div class="tic-tac-toe-wrapper">
+    <h1>Крестики-нолики</h1>
+    <button class="button" id="restart-btn">
+        Рестарт
+    </button>
+
+    <div class="tic-tac-toe__current-move" aria-live="polite">
+        <span id="turn-label">Сейчас ходит </span>
+        
+        <span id="move-value"></span>
+    </div>
+
+    <div class="tic-tac-toe-inner">
+        <div class="tic-tac-toe" id="tic-tac-toe">
+            <button class="tic-tac-toe__ceil" data-row="1" data-col="1" title="Строка 1, столбец 1"></button>
+            <button class="tic-tac-toe__ceil" data-row="1" data-col="2" title="Строка 1, столбец 2"></button>
+            <button class="tic-tac-toe__ceil" data-row="1" data-col="3" title="Строка 1, столбец 3"></button>
+            <button class="tic-tac-toe__ceil" data-row="2" data-col="1" title="Строка 2, столбец 1"></button>
+            <button class="tic-tac-toe__ceil" data-row="2" data-col="2" title="Строка 2, столбец 2"></button>
+            <button class="tic-tac-toe__ceil" data-row="2" data-col="3" title="Строка 2, столбец 3"></button>
+            <button class="tic-tac-toe__ceil" data-row="3" data-col="1" title="Строка 3, столбец 1"></button>
+            <button class="tic-tac-toe__ceil" data-row="3" data-col="2" title="Строка 3, столбец 2"></button>
+            <button class="tic-tac-toe__ceil" data-row="3" data-col="3" title="Строка 3, столбец 3"></button>
+        </div>
+    </div>
+</div>
+
+<script src="tic-tac-toe.js" type="module"></script>
+</body>
+</html>

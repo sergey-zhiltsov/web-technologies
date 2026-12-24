@@ -1,0 +1,27 @@
+@import "assets/style/index.css";
+
+body {
+    margin: 0;
+}
+
+html {
+    font-family: 'HelveticaNeueCyr', sans-serif;
+}
+* { box-sizing: border-box; }
+body { background: #f2f5fc; color: #172442; }
+.tic-tac-toe-wrapper { margin: 4vh auto; width: min(96vw, 58vh + 36px, 480px); }
+h1 { margin: 0; font-size: clamp(24px, 6vw, 34px); }
+.tic-tac-toe__current-move { font-size: 20px; }
+.tic-tac-toe { background: #dce4f6; border: 0; border-radius: 20px; }
+.tic-tac-toe__ceil {
+    border: 0; border-radius: 12px; color: #255ed7; background: white;
+    font: bold clamp(32px, 10vw, 68px) Arial, sans-serif;
+    min-width: 0; min-height: 0; padding: 0;
+}
+.tic-tac-toe__ceil:empty:hover { background: #f7faff; }
+[data-symbol="O"] { color: #ce4d36; }
+.button {
+    order: 1; background: #255ed7; color: white; border: none;
+    padding: 14px 40px; border-radius: 12px; font-size: 17px; cursor: pointer;
+}
+.button:hover { background: #1948aa; }
